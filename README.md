@@ -9,4 +9,5 @@ This is not just about money. It is about sustainability, responsibility, and re
 
 Open source deserves more than praise. It deserves structural support, fair compensation, and moral recognition. Anything less is exploitation dressed up as innovation.
 
-Would you like a more aggressive version, a more professional version, or a version tailored for LinkedIn or a public statement?
+
+<img width="1672" height="941" alt="78d25e33-454c-441d-8884-de2823d2d957" src="https://github.com/user-attachments/assets/b54b4fe7-bb4b-4a5a-af58-e6178e5940c3" />
